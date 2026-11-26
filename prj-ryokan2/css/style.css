@@ -1,0 +1,1061 @@
+/*Desktop*/
+
+
+body {
+    background: linear-gradient(to bottom,
+            rgba(248, 232, 238, 0.5),
+            rgba(253, 206, 223, 0.5),
+            rgba(255, 170, 199, 0.3));
+}
+
+#background {
+    position: relative;
+    background-image: url(../images/invernoSakura.jpg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 100vh;
+    margin-bottom: 2%;
+}
+
+
+
+.gradiente {
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.5);
+    inset: 0;
+}
+
+.divTitulo{
+   position: relative;
+   display: flex;
+   flex-direction: column;
+   z-index: 1;
+}
+
+.titulo{
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    font-size: 47px;
+    padding-top: 20%;
+    margin-left: 4%;
+    margin-right: 1%;
+}
+
+.tituloV2{
+    color: rgb(221, 91, 128);
+    font-family: "Montserrat", sans-serif;
+    font-size: 47px;
+    padding-top: 20%;
+}
+
+.containerBack{
+    display: flex;
+    flex-direction: row;
+}
+
+.subtitulo{
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    font-size: 22px;
+    margin-left: 4%;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+
+nav{
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    background-color: rgb(255, 106, 148);
+}
+
+.ulMenu{
+    display: flex;
+    justify-content: space-between;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.liMenu{
+    display: block;
+    margin: 0;
+}
+
+.liMenu a{
+    display: block;
+    color: white;
+    font-size: 18px;
+    font-family: "DM Sans",sans-serif;
+    font-weight: 300;
+    transition: all 0.5s;
+    padding: 20px 10px;
+}
+
+.liMenu a:hover{
+    background-color: rgba(0,0,0,0.2);
+}
+
+
+.divMenu{
+    display: flex;
+    justify-self: center;
+    gap: 10px;
+    padding-left: 13%;
+}
+
+.btnMenu{
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
+    color: white;
+    background-color: rgb(221, 91, 128);
+    border-radius: 35px;
+    padding: 10px 20px;
+    transition: all 0.5s; 
+}
+
+.btnMenu i {
+    font-size: 18px;
+    margin-right: 5px;
+}
+
+.btnMenu:hover{
+    color: rgb(221, 91, 128);
+    background-color: white;
+}
+
+.logo{
+    justify-self: start;
+    margin-left: 13%;
+}
+
+.logo a img{
+    width: 50px;
+}
+
+#menu-toggle {
+    display: none;
+    cursor: pointer;
+    z-index: 999999;
+}
+
+.hamburger-label {
+    display: none;
+    flex-direction: column;
+    gap: 6px;
+    padding: 5px;
+    cursor: pointer;
+}
+
+.hamburger-label span {
+    display: block;
+    width: 30px;
+    height: 3px;
+    background-color: #ffffff;
+    border-radius: 2px;
+}
+
+
+.secSobre {
+    position: relative;
+    padding: 3%;
+    margin-bottom: 0.5%;
+}
+
+.container1 {
+    display: flex;
+    gap: 4%;
+    margin-bottom: 6%;
+    
+    
+}
+
+.imgSobre {
+    position: relative;
+    width: 90%;
+    border-radius: 10px;
+    height: 250px;
+    margin-left: 3%;
+}
+
+.div01 {
+    position: relative;
+    width: 48%;
+    margin: 0;
+    margin-left: 1.5%;
+}
+
+.gradiente2 {
+    position: absolute;
+    background-color: rgba(100, 6, 252,);
+    inset: 0;
+    border-radius: 10px;
+}
+
+.subtitulo2 {
+    color: rgb(198, 93, 123);
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 40px;
+    margin-bottom: 3%;
+    margin-right: 2%;
+}
+
+.p1 {
+    text-align: justify;
+    font-family: "Inter", sans-serif;
+    font-size: 23px;
+    margin-left: 2%;
+}
+
+.div1 {
+    width: 55%;
+    margin-right: 3%;
+ 
+}
+
+.caixaLoc {
+    box-sizing: border-box;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.3);
+    width: 45%;
+    border-radius: 10px;
+    padding: 1.5%;
+    padding-top: 0.5%;
+    padding-bottom: 0.7%;
+    flex-shrink: 0;
+}
+
+.subLoc {
+    color: rgb(223, 109, 141);
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 30px;
+}
+
+.pLoc {
+    width: 100%;
+    font-family: "Inter", sans-serif;
+    font-size: 18px;
+    margin-left: 1.5%;
+    margin-bottom: 1.2%;
+}
+
+.endLoc {
+    color: white;
+    width: 85%;
+    background-color: rgb(231, 125, 143);
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 17px;
+    border-radius: 5px;
+    padding: 0.5%;
+    padding-left: 1.2%;
+    margin-left: 16%;
+}
+
+
+.caixaDif {
+    box-sizing: border-box;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.3);
+    width: 46%;
+    border-radius: 10px;
+    padding: 1.5%;
+    padding-top: 0.5%;
+    padding-bottom: 0.1%;
+    padding-left: 1%;
+    flex-shrink: 0;
+}
+
+.pDif {
+    font-family: "Inter", sans-serif;
+    font-size: 18px;
+    margin-left: 1.5%;
+    margin-bottom: 1.2%;
+}
+
+.containerV2 {
+    display: flex;
+    gap: 7.5%;
+    margin-left: 3%;
+}
+
+
+
+
+.secFunc {
+    position: relative;
+    justify-content: center;
+    margin-bottom: 7%;
+}
+
+
+.tituloFunc {
+    color: rgb(223, 109, 141);
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 45px;
+    margin-bottom: 1%;
+}
+
+.subFunc {
+    width: 95%;
+    color: rgb(192, 95, 123);
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 22px;
+    margin-left: 0.5%;
+    margin-bottom: 2%;
+}
+
+.divTituloFunc {
+    display: flex;
+    justify-content: left;
+    flex-direction: column;
+    width: 90%;
+    padding: 1%;
+    margin-left: 5.5%;
+}
+
+.caixaFunc {
+    box-sizing: border-box;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    width: 20%;
+}
+
+.imgFunc {
+    width: 100%;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+
+}
+
+.subBoxFunc {
+    color: rgb(223, 109, 141);
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    font-size: 25px;
+}
+
+.pFunc {
+    text-align: start;
+    font-family: "Inter", sans-serif;
+    font-size: 16.5px;
+    margin-left: 3%;
+}
+
+.divFunc {
+    padding: 2.5%;
+}
+
+.containerFunc {
+    display: flex;
+    justify-content: center;
+    gap: 2%;
+    margin-bottom: 2%;
+}
+
+
+
+
+.secDesc {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 4%;
+}
+
+
+.boxDesc {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    box-sizing: border-box;
+    box-shadow: 0 0 15px #ff00404d;
+    border-radius: 15px;
+    width: 85%;
+}
+
+.subDesc {
+    color: rgb(198, 93, 123);
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 50px;
+    margin-bottom: 7%;
+}
+
+.pPrimavera {
+    color: rgb(221, 91, 128);
+    font-family: "Roboto", sans-serif;
+    font-weight: 600;
+    font-size: 26px;
+    margin-left: 1.5%;
+}
+
+.pDesc {
+    font-family: "Inter", sans-serif;
+    font-size: 19px;
+    margin-left: 1.5%;
+    margin-bottom: 8%;
+}
+
+.linkDesc {
+    display: flex;
+    justify-content: center;
+    font-family: "Montserrat", sans-serif;
+    font-size: 20px;
+    color: white;
+    background-color: rgb(221, 91, 128);
+    width: 80%;
+    padding: 1%;
+    border-radius: 5px;
+    transition: all 0.5s;
+}
+
+.linkDesc:hover {
+    color: rgb(221, 91, 128);
+    background-color: white;
+}
+
+.divDesc {
+    width: 100%;
+    padding-top: 2%;
+    padding-left: 3%;
+    padding-right: 3%;
+    padding-bottom: 0%;
+}
+
+.miniCido {
+    width: 50%;
+    border-top-left-radius: 40%;
+    border-bottom-left-radius: 40%;
+    border-top-right-radius: 15px;
+}
+
+
+.secCards {
+    position: relative;
+    margin-bottom: 4%;
+    padding: 1%;
+}
+
+.titulo3 {
+    color: rgb(198, 93, 123);
+    display: flex;
+    justify-content: left;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 45px;
+    margin-left: 7.5%;
+    margin-bottom: 2%;
+}
+
+
+.caixaCard {
+    box-sizing: border-box;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    width: 25%;
+    padding-bottom: 1%;
+    transition: all 0.5s;
+}
+
+.imgCards {
+    display: block;
+    width: 100%;
+    margin-bottom: 5%;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.subCards {
+    color: rgb(198, 93, 123);
+    font-family: "Raleway", sans-serif;
+    font-size: 25px;
+    font-weight: 400;
+    margin-left: 2%;
+    margin-bottom: 3%;
+}
+
+.pCards {
+    text-align: justify;
+    width: 95%;
+    font-family: "Inter", sans-serif;
+    font-size: 16.5px;
+    margin-left: 2.5%;
+    margin-bottom: 7%;
+    flex-shrink: 0;
+}
+
+.partir {
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    margin-left: 3%;
+}
+
+.precoCards {
+    color: rgb(198, 93, 123);
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 23px;
+    margin-left: 4.5%;
+    margin-bottom: 1%;
+}
+
+.linkCards {
+    width: 96%;
+    color: white;
+    background-color: rgb(198, 93, 123);
+    display: flex;
+    justify-content: center;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 20px;
+    padding: 2%;
+    margin-left: 2%;
+    transition: all 0.5s;
+    border-radius: 5px;
+}
+
+.linkCards:hover {
+    background-color: white;
+    color: rgb(198, 93, 123);
+    ;
+}
+
+.divCards {
+    padding: 1%;
+}
+
+.container2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3%;
+}
+
+
+
+
+
+.secCaixas {
+    position: relative;
+    margin-bottom: 5%;
+}
+
+.tituloCaixa {
+    color: rgb(198, 93, 123);
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 40px;
+    margin-left: 4%;
+    padding: 1%;
+}
+
+.subCaixa {
+    color: rgb(198, 93, 123);
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 23px;
+    margin-left: 4.3%;
+}
+
+.divCaixa {
+    display: flex;
+    justify-content: left;
+    flex-direction: column;
+    margin-left: 5%;
+    margin-bottom: 3%;
+}
+
+
+.caixaEvento {
+    display: flex;
+    width: 40%;
+    box-sizing: border-box;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+    flex-shrink: 0;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    border-top-left-radius: 30px;
+    border-bottom-left-radius: 30px;
+}
+
+.imagemRosa {
+    display: block;
+    width: 45%;
+    border-top-left-radius: 30px;
+    border-bottom-left-radius: 30px;
+    border-top-right-radius: 40%;
+    border-bottom-right-radius: 40%;
+    flex-shrink: 0;
+}
+
+.subAcomod {
+    color: rgb(198, 93, 123);
+    width: 100%;
+    font-family: "DM Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 27px;
+    margin: 0;
+    margin-right: 30%;
+}
+
+.pAcomod {
+    width: 100%;
+    font-family: "Inter", sans-serif;
+    margin-left: 1%;
+    margin-bottom: 17%;
+}
+
+.aAcomod {
+    color: white;
+    background-color: rgb(198, 93, 123);
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 20px;
+    border-radius: 10px;
+    padding: 2.5%;
+    transition: all 0.5s;
+    margin-left: 0;
+}
+
+.aAcomod:hover {
+    color: rgb(253, 121, 121);
+    background-color: rgb(255, 255, 255);
+}
+
+.divAcomod {
+    width: 55%;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+
+.containerCaixas {
+    display: flex;
+    justify-content: center;
+    gap: 3%;
+    margin-right: 3%;
+}
+
+footer {
+    background-color: white;
+    width: 100%;
+    position: relative;
+    padding: 2%;
+}
+
+.imgLogo {
+    display: block;
+    width: 70%;
+    margin: 0;
+    margin-left: 27%;
+}
+
+.divLogo {
+    width: 25%;
+}
+
+
+.linkFooter {
+    color: rgb(198, 93, 123);
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 19px;
+    margin-bottom: 4%;
+    transition: all 0.5s;
+}
+
+.linkFooter:hover {
+    text-decoration: underline;
+}
+
+
+.divLinkP {
+    display: flex;
+    flex-direction: column;
+    padding-top: 1%;
+}
+
+.subFooter {
+    color: rgb(198, 93, 123);
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 22px;
+}
+
+.pFoot {
+    text-align: start;
+    width: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 400;
+    font-size: 16.5px;
+    margin-bottom: 1%;
+}
+
+.divContFoot {
+    padding-bottom: 3.5%;
+}
+
+.telFoot {
+    color: rgb(198, 93, 123);
+    width: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 400;
+    font-size: 19px;
+    margin-bottom: 5%;
+}
+
+.linkFC {
+    display: flex;
+    justify-content: center;
+    color: white;
+    background-color: rgb(236, 112, 147);
+    border-radius: 10px;
+    width: 60%;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 19px;
+    padding: 1%;
+    margin-bottom: 2%;
+}
+
+.linkFC:hover {
+    background-color: rgb(175, 83, 109);
+}
+
+
+.copy {
+    font-family: "Inter", sans-serif;
+    font-size: 15px;
+    margin-top: 9%;
+}
+
+.divCopy {
+    padding-top: 3%;
+}
+
+.containerFoot {
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6%;
+}
+
+.containerFoot>div {
+    width: 25%;
+}
+
+
+@media (max-width: 768px) {
+
+    nav {
+        position: relative;
+        width: 100%;
+        min-height: 70px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 20px;
+        box-sizing: border-box;
+        background-color: rgb(255, 106, 148);
+    }
+
+    .logo {
+        margin-left: 0;
+    }
+
+    .logo a img {
+        width: 50px;
+    }
+
+    #menu-toggle {
+        display: none;
+    }
+
+    .hamburger-label {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        padding: 5px;
+        cursor: pointer;
+        z-index: 1001;
+    }
+
+    .hamburger-label span {
+        display: block;
+        width: 30px;
+        height: 3px;
+        background-color: white;
+        border-radius: 2px;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        flex-direction: column;
+        background-color: rgb(255, 106, 148);
+        padding: 10px 0;
+        margin: 0;
+        z-index: 1000;
+    }
+
+    #menu-toggle:checked ~ .nav-links {
+        display: flex;
+    }
+
+    .ulMenu {
+        align-items: center;
+    }
+
+    .liMenu {
+        width: 100%;
+        text-align: center;
+    }
+
+    .liMenu a {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 15px;
+    }
+
+    .divMenu {
+        display: none;
+    }
+
+    /* Cabeçalho */
+    .colunaCabecalho {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        padding: 15px;
+        width: 100%;
+    }
+
+    /* Títulos */
+    .titulo{
+        padding-top: 30%;
+        font-size: 35px;
+        }
+
+    .tituloV2{
+        padding-top: 30%;
+        font-size: 35px;
+    }    
+
+    .subtitulo {
+        width: 80%;
+       font-size: 20px;
+    }
+
+    .subtitulo2{
+        font-size: 30px;
+    }
+
+    .p1{
+        font-size: 18px;
+        padding-bottom: 1%;
+        margin: 0;
+  
+    }
+
+    .subLoc{
+        font-size: 28px;
+    }
+
+    .pLoc{
+        font-size: 18px;
+    }
+
+    .secSobre {
+        position: relative;
+        padding: 1%;
+        margin-bottom: 0.3%;
+    }
+
+    /* Containers */
+    .container1,
+    .containerV2,
+    .containerFunc,
+    .container2,
+    .containerCaixas,
+    .containerFoot {
+        width: 100%;
+        max-width: 100%;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        padding: 20px 0;
+    }
+
+    /* Caixas */
+    .div01,
+    .div1,
+    .caixaLoc,
+    .caixaDif,
+    .caixaFunc,
+    .caixaCard,
+    .caixaEvento {
+        width: 90%;
+        max-width: 90%;
+        margin: 0 auto 10px;
+        padding: 15px;
+    }
+
+    /* Descrição */
+    .boxDesc {
+        width: 90%;
+        max-width: 90%;
+        flex-direction: column;
+        gap: 15px;
+        margin: 0 60px;
+    }
+
+    .miniCido,
+    .imagemRosa {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+
+    .miniCido {
+        border-radius: 0 0 15px 15px;
+    }
+
+    .imagemRosa {
+        border-radius: 20px 20px 0 0;
+    }
+
+    /* Evento */
+    .caixaEvento {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .divAcomod {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    /* Títulos menores */
+    .tituloFunc,
+    .titulo3,
+    .tituloCaixa{
+        font-size: 26px;
+        text-align: center;
+        margin: 10px 0;
+
+    }
+
+    .tituloFunc{
+        font-size: 30px;
+    }
+
+    .subFunc{
+        text-align: center;
+        font-size: 18px;
+        margin-left: 5%;
+    }
+
+
+    .subDesc {
+        font-size: 32px;
+        text-align: center;
+        margin: 10px 0;
+    }
+    
+
+    .pPrimavera{
+        font-size: 23px;
+    }
+
+    .pDesc{
+        margin-bottom: 5.5%;
+        font-size: 16.5px;
+    }
+
+    .linkDesc{
+        font-size: 17px;
+        margin-left: 5%;
+        margin-bottom: 2%;
+        width: 90%;
+    }
+
+    .titulo3{
+        font-size: 29px;
+        margin-left: 5%;
+    }
+
+    /* Textos */
+    .subCaixa {
+        width: 90%;
+        max-width: 90%;
+        margin: 0 auto;
+        text-align: center;
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+
+    .tituloCaixa{
+        font-size: 30px;
+    }
+
+    .subCaixa{
+        font-size: 19.5px;
+    }
+
+
+    .pAcomod{
+        margin-bottom: 8%;
+    }
+
+    .aAcomod{
+        font-size: 16px;
+    }
+
+    .divCaixa{
+        display: flex;
+        justify-content: left;
+    }
+
+    /* Rodapé */
+    .containerFoot > div {
+        width: 90%;
+        max-width: 90%;
+        text-align: center;
+    }
+
+    /* Logo */
+    .imgLogo {
+        width: 50%;
+        max-width: 50%;
+        height: auto;
+        margin: 0 auto;
+    }
+
+    /* Links */
+    .linkFC {
+        width: 80%;
+        max-width: 80%;
+        margin: 0 auto 15px;
+    }
+
+    
+}
