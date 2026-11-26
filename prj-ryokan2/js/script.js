@@ -1,49 +1,52 @@
-function mostrar() {
+function mostrar(event) {
 
-    let = nome = getElementById("nome").value;
+    event.preventDefault();
 
-    let = dataH = getElementById("dataHosp").value;
+let nome = document.getElementById("nome").value;
 
-    let email = getElementById("email").value;
+let dataH = document.getElementById("dataHosp").value;
 
-    let tel = getElementById("telefone").value;
+let email = document.getElementById("email").value;
 
-    let rg = getElementById("rg").value;
+let tel = document.getElementById("telefone").value;
 
-    let cpf = getElementById("cpf").value;
+let rg = document.getElementById("rg").value;
 
-    let sexo = document.querySelector('input[name"sexo"]:checked').value;
+let cpf = document.getElementById("cpf").value;
 
-    let = adicional = 0;
+let sexo = document.querySelector('input[name="genero"]:checked').value;
 
-    let cafe = getElementById("cafe").value;
+let adicional = 0;
 
-    if (cafe.checked) {
-        adicional += cafe;
-    }
+let cafe = document.getElementById("cafe");
 
-    let almoco = getElementById("almoco").value;
+if (cafe.checked) {
+adicional += parseFloat(cafe.value);
+}
 
-    if (almoco.checked) {
-        adicional += almoco;
-    }
+let almoco = document.getElementById("almoco");
 
-    let jantar = getElementById("jantar").value;
+if (almoco.checked) {
+adicional += parseFloat(almoco.value);
+}
 
-    if (jantar.checked) {
-        adicional += cafe;
-    }
+let jantar = document.getElementById("jantar");
 
-    let suite = getElementById("select").value;
+if (jantar.checked) {
+adicional += parseFloat(jantar.value);
+}
 
-    let total = adicional + suite;
+let suite = parseFloat(document.getElementById("select").value);
 
-    document.getElementById(pNome).innerHTML = "Nome: " + nome;
-    document.getElementById(pDataNasc).innerHTML = "Data de hospedagem: " + dataH;
-    document.getElementById(pEmail).innerHTML = "Email: " + email;
-    document.getElementById(pCpf).innerHTML = "CPF: " + cpf;
-    document.getElementById(pRg).innerHTML = "RG: " + rg;
-    document.getElementById(pGenero).innerHTML = "Gênero: " + sexo;
-    document.getElementById(valorTotal).innerHTML = "Valor Total: " + total;
+let total = adicional + suite;
+
+document.getElementById("pNome").innerHTML = "Nome: " + nome;
+document.getElementById("pDataNasc").innerHTML = "Data de hospedagem: " + dataH;
+document.getElementById("pEmail").innerHTML = "Email: " + email;
+document.getElementById("pTelefone").innerHTML = "Telefone: " + tel;
+document.getElementById("pCpf").innerHTML = "CPF: " + cpf;
+document.getElementById("pRg").innerHTML = "RG: " + rg;
+document.getElementById("pGenero").innerHTML = "Gênero: " + sexo;
+document.getElementById("valorTotal").innerHTML = "Valor Total: ¥" + total;
 }
 

@@ -267,7 +267,7 @@ nav{
     width: 100%;
     display: flex;
     flex-direction: row;
-    gap: 8%;
+    gap: 12%;
     margin-bottom: 3%;
 }
 
@@ -283,7 +283,7 @@ nav{
     width: 100%;
     display: flex;
     flex-direction: row;
-    gap: 15%;
+    gap: 9%;
     margin-bottom: 3%;
 }
 
@@ -291,6 +291,7 @@ nav{
 
 .divInput{
     width: 47%;
+    border-radius: 5px;
 }
 
 .divInputRb{
@@ -312,6 +313,15 @@ nav{
     width: 100%;
 }
 
+#nome:focus{
+    outline: 1px solid rgb(221, 91, 128);
+}
+
+#idade{
+    font-family: "DM Sans", sans-serif;
+    width: 50%;
+}
+
 #idade{
     font-family: "DM Sans", sans-serif;
     width: 50%;
@@ -323,21 +333,46 @@ nav{
     padding: 1%;
 }
 
+#email:focus{
+    outline: 1px solid rgb(221, 91, 128);
+}
+
 #telefone{
     font-family: "DM Sans", sans-serif;
 }
 
+
+#telefone:focus{
+    outline: 1px solid rgb(221, 91, 128);
+}
+
+
 #cpf{
     width: 100%;
+    font-family: "DM Sans", sans-serif;
+}
+
+#cpf:focus{
+    outline: 1px solid rgb(221, 91, 128);
 }
 
 #rg{
     width: 90%;
+    font-family: "DM Sans", sans-serif;
+
+}
+
+#rg:focus{
+    outline: 1px solid rgb(221, 91, 128);
 }
 
 #select{
     font-family: "DM Sans", sans-serif;
     padding: 1%;
+}
+
+#select:focus{
+    outline: 1px solid rgb(221, 91, 128);
 }
 
 #enviar{

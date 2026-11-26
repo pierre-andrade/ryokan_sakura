@@ -12,7 +12,6 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
     <script src="./js/script.js" defer></script>
 </head>
-</head>
 
 <body>
 
@@ -78,15 +77,15 @@
                     <h1>Reservas</h1>
                     <h2>Faça já seu orçamento para reserva nas suas férias dos sonhos</h2>
 
-                    <form action="" method="post">
+                    <form action="" method="post" onsubmit = "mostrar(event)">
 
                         <div class="contLabel">
                             <div>
-                                <label for="Nome" class="label">Nome</label>
+                                <label for="nome" class="label">Nome</label>
                             </div>
 
                             <div>
-                                <label for="Data de Hospedagem" class="label">Data de hospedagem</label>
+                                <label for="dataHosp" class="label">Data de hospedagem</label>
                             </div>
                         </div>
 
@@ -114,14 +113,14 @@
                         <div class="contInput3">
 
                             <div class="divInput">
-                                <input type="email" name="email" id="email" required placeholder="Ex.viajante2000@gmail.com">
+                                <input type="email" name="email" id="email" required placeholder="Ex.cidaviajante2000@gmail.com">
                             </div>
 
                             <div class="divInput">
-                                <input type="tel" name="telefone" id="telefone" placeholder="Ex.(11) 00000-0000">
+                                <input type="tel" name="telefone" id="telefone" placeholder="Ex.(11) 00000-0000" required>
                             </div>
 
-                            <script>$("#telefone").mask(("(00) 00000-0000"));</script>
+                            
 
                         </div>
 
@@ -142,15 +141,15 @@
                         <div class="contInput2">
 
                             <div>
-                                <input type="number" name="cpf" id="cpf" placeholder="Ex.000.000.000.00">
+                                <input type="text" name="cpf" id="cpf" placeholder="Ex.000.000.000.00">
 
-                                <script>$("#cpf").mask(("000.000.000.00"))</script>
+                               
                             </div>
 
                             <div>
-                                <input type="number" name="rg" id="rg" placeholder="Ex.00.000.000.00">
+                                <input type="text" name="rg" id="rg" placeholder="Ex.00.000.000.00">
 
-                                <script>$("#rg").mask(("00.000.000.00"))</script>
+                               
                             </div>
 
                             <div class="divInputRb">
@@ -204,7 +203,7 @@
                         </div>
 
                         <div>
-                            <input type="submit" value="Enviar" id="enviar" onsubmit="mostrar()">
+                            <input type="submit" value="Enviar" id="enviar">
                         </div>
                     </form>
 
@@ -219,6 +218,7 @@
                 <p id="pNome" class="pExibe"></p>
                 <p id="pDataNasc" class="pExibe"></p>
                 <p id="pEmail" class="pExibe"></p>
+                <p id="pTelefone" class="pExibe"></p>
                 <p id="pCpf" class="pExibe"></p>
                 <p id="pRg" class="pExibe"></p>
                 <p id="pGenero" class="pExibe"></p>
