@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/form.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Epilogue:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <script src="./js/script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+
+            <div class="logo">
+                <a href="file:///D:/1ano/pw1/prj-ryokannovo/index.html">
+                    <img src="images/logoRosa.png" alt="">
+                </a>
+            </div>
+
+
+            <ul class="nav-links ulMenu">
+                <li class="liMenu">
+                    <a href="file:///D:/1ano/pw1/prj-ryokannovo/index.html">Home</a>
+                </li>
+
+                <li class="liMenu">
+                    <a href="file:///D:/1ano/pw1/prj-ryokannovo/acomodacoes.html">Acomodações</a>
+                </li>
+
+                <li class="liMenu">
+                    <a href="file:///D:/1ano/pw1/prj-ryokannovo/atracoes.html">Eventos</a>
+                </li>
+
+                <li class="liMenu">
+                    <a href="file:///D:/1ano/pw1/prj-ryokannovo/form.html">Contato</a>
+                </li>
+            </ul>
+
+            
+
+            <div class="divMenu">
+                <a href="" class="btnMenu">Login</a>
+                <a href="" class="btnMenu"> <i class="bi bi-person-circle"></i> Minhas reservas</a>
+            </div>
+
+        </nav>
+    </header>    
+
+        <section id="background">
+            <div class="gradiente"></div>
+
+            <div class="divTitulo">
+                <h1 class="titulo">Reservas</h1>
+                <h2 class="subtitulo">Faça seu orçamento no formulário abaixo e confirme pra já sua hospedagem no Ryokan!</h2>
+
+                <a href="#secForm" class="btn">Reservar</a>
+            </div>
+        </section>
+
+        <section class="secForm" id="secForm">
+
+
+            <div class="caixaForm">
+
+                <div class="divForm">
+                    <h1>Reservas</h1>
+                    <h2>preencha o formulário ao lado e solicite o orçamento</h2>
+                    
+
+                    
+                </div>
+
+
+                <div class="divForm2">
+                    <h2>Faça já seu orçamento para as férias dos sonhos.</h2>
+
+                    <form action="" method="post" onsubmit = "mostrar(event)">
+
+                        <div>
+                            <label for="nome" class="label">Nome</label>
+                        </div>
+
+                        <div>
+                            <input type="text" id="nome" required>
+                        </div>
+
+                        <div>
+                            <label for="email" class="label">E-mail</label>
+                        </div>
+
+                        <div>
+                            <input type="email" id="email" required>
+                        </div>
+
+                       <div class="contForm">
+
+                            <div class="div1">
+                                <div>
+                                    <label for="telefone" class="label">Telefone</label> <label for="" class="opc">(opcional)</label>
+                                </div>
+
+                                <div>
+                                    <input type="tel" id="telefone">
+                                </div>
+                            </div>
+
+                            <div class="div1">
+
+                                <div>
+                                    <label for="Gênero" class="labelSex">Gênero</label>
+                                </div>
+                                
+                               <div class="rb"> 
+                                    <span class="span">masculino</span><input type="radio" name="sexo" id="fem" class="rb" required value="Masculino">
+                                    <span class="span">feminino</span><input type="radio" name="sexo" id="masc" class="rb" required value="Feminino">
+                                    <span class="span">outro</span><input type="radio" name="sexo" id="outro" required value="Outro">
+                               </div> 
+
+                            </div>
+
+                       </div>
+
+                        <div class="contForm2">
+                            <div class="div2">
+                                <div>
+                                    <label for="dataHosp" class="label">Data de hospedagem</label>
+                                </div>
+
+                                <div>
+                                    <input type="date" id="dataHosp" required>
+                                </div>
+                            </div>
+
+                            <div class="div2">
+                                <label for="select" class="label">Acomodação</label>
+
+                                <select name="" id="suite">
+                                    <option value="12000" class="op">Quarto yasuragi</option>
+                                    <option value="35000" class="op">Quarto Kazumi</option>
+                                    <option value="85000" class="op">Suite Sakura</option>
+                                </select>
+                            </div>
+
+                             <div class="div2">
+                                <div>
+                                    <label for="diaria" class="label">Diárias</label>
+                                </div>
+
+                                <div>
+                                    <input type="number" id="diaria" min="1" required>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="" class="labelCb">Adicionais</label> <label class="opc">(¥2000)</label>
+                        </div>
+
+                        <div>
+                            <label for="" class="span2">Café da manhã</label><input type="checkbox" value="2000" id="cafe" class="cb">
+                            <label for="" class="span2">Almoço</label><input type="checkbox" value="2000" id="almoco" class="cb">
+                            <label for="" class="span2">jantar</label><input type="checkbox" value="2000" id="jantar" class="cb">
+                            <label for="" class="span2">kaiseki</label><input type="checkbox" value="2000" id="kaiseki" class="cb">
+                        </div>
+
+
+                        <div class="divTermo"><input type="checkbox" class="cbzinha"><label for="" class="termo">Você concorda com o uso dos seus dados pessoais para o preenchimento do formulário?</label></div>
+
+                        <div>
+                            <input type="submit" value="Fazer orçamento">
+                        </div>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+            <div class="caixaExibe">
+
+                <div class="divExibe1">
+
+                    <div class="divI">
+                        <i class="fa-regular fa-user"></i> 
+
+                        <h2>Orçamento</h2>
+                    </div>
+
+                </div>
+
+                <div class="divFormO">
+
+                    <form action="">
+
+                        <div class="containerO">
+                            <div class="divO">
+                                <div>
+                                    <label for="nomeO" class="labelO">Nome</label>
+                                </div>
+
+                                <div>
+                                    <input type="text" id="nomeO">
+                                </div>
+                            </div>
+
+                            <div class="divO">
+                                <div>
+                                    <label for="emailO" class="labelO">E-mail</label>
+                                </div>
+
+                                <div>
+                                    <input type="email" id="emailO">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="containerO2">
+                            <div class="divO2">
+                                <div>
+                                    <label for="" class="labelO">Telefone</label>
+                                </div>
+
+                                <div>
+                                    <input type="tel" id="telefoneO">
+                                </div>
+                            </div>
+
+                            <div class="divO2">
+                                <div>
+                                    <label for="dataHospO" class="labelO">Data de hospedagem</label>
+                                </div>
+
+                                <div>
+                                    <input type="date" id="dataHospO">
+                                </div>
+                            </div>
+
+                            <div class="divO2">
+                                <div>
+                                    <label for="generoO" class="labelO">Gênero</label>
+                                </div>
+
+                                <div>
+                                    <input type="text" id="generoO">
+                                </div>
+                            </div>
+                        </div>
+
+
+
+
+                    </form>
+
+                </div>
+            </div>
+
+         
+
+
+        </section>
+    
+</body>
+
+</html>
