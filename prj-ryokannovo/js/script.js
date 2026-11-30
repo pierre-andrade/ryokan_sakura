@@ -59,7 +59,6 @@ if (kaiseki.checked) {
     }
 }
 
-
 if (adicionalE != undefined){
     adicionalET = adicionalE + ", ";
 }
@@ -89,55 +88,17 @@ let total = suite*quantDiaria + adicional;
 
 let valorDiaria = total/quantDiaria;
 
-document.getElementById("pNome").innerHTML = "Nome: " + nome;
-document.getElementById("pDataHosp").innerHTML = "Data de hospedagem: " + dataH;
-document.getElementById("pEmail").innerHTML = "Email: " + email;
-document.getElementById("pTelefone").innerHTML = "Telefone: " + tel;
-document.getElementById("pGenero").innerHTML = "Gênero: " + sexo;
-document.getElementById("pAdicional").innerHTML = "Adicionais: " + adicionalET;
-document.getElementById("pAcomodacao").innerHTML = "Acomodação: " + suiteE;
-document.getElementById("pDiaria").innerHTML = "Quantidade de diárias: " + quantDiaria;
-document.getElementById("valorTotal").innerHTML = "Valor Total: ¥" + total;
-document.getElementById("valorDiaria").innerHTML = "Valor da diária: ¥" + valorDiaria;
+document.getElementById("nomeO").value = nome;
+document.getElementById("emailO").value = email;
+document.getElementById("telefoneO").value = tel;
+document.getElementById("dataHospO").value = dataH;
+document.getElementById("generoO").value = sexo;
+document.getElementById("adicionalO").value = adicionalET;
+document.getElementById("acomodacaoO").value =  suiteE;
+document.getElementById("diariaO").value = quantDiaria;
+document.getElementById("valorTotalO").value = "¥" + total;
+document.getElementById("valorDiariaO").value = "¥" + valorDiaria;
 
+document.getElementById("caixaExibe").style.display = "block";
 
-
-
-let dados = {
-    nome: nome,
-    email: email,
-    telefone: tel,
-    data: dataH,
-    genero: sexo,
-    diaria: quantDiaria,
-    acomodacao: suite,
-    adicionais: {
-        cafe: cafe.checked,
-        almoco: almoco.checked,
-        jantar: jantar.checked,
-        kaiseki: kaiseki.checked
-    }
-};
-
-localStorage.setItem("dadosReserva", JSON.stringify(dados));
-}
-
-let dadosSalvos = JSON.parse(localStorage.getItem("dadosReserva"));
-
-if (dadosSalvos != null) {
-    document.getElementById("nome").value = dadosSalvos.nome;
-    document.getElementById("email").value = dadosSalvos.email;
-    document.getElementById("telefone").value = dadosSalvos.telefone;
-    document.getElementById("dataHosp").value = dadosSalvos.data;
-    document.getElementById("diaria").value = dadosSalvos.diaria;
-    document.getElementById("suite").value = dadosSalvos.acomodacao;
-
-    document.querySelector(
-        `input[name="sexo"][value="${dadosSalvos.genero}"]`
-    ).checked = true;
-
-    document.getElementById("cafe").checked = dadosSalvos.adicionais.cafe;
-    document.getElementById("almoco").checked = dadosSalvos.adicionais.almoco;
-    document.getElementById("jantar").checked = dadosSalvos.adicionais.jantar;
-    document.getElementById("kaiseki").checked = dadosSalvos.adicionais.kaiseki;
 }
