@@ -1,0 +1,1009 @@
+/*Desktop*/
+
+*{
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(to bottom,
+            rgba(248, 232, 238, 0.5),
+            rgba(253, 206, 223, 0.5),
+            rgba(255, 170, 199, 0.3));
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+main{
+    padding: 1%;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+
+nav{
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    background-color: rgb(255, 106, 148);
+}
+
+.ulMenu{
+    display: flex;
+    justify-content: space-between;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.liMenu{
+    display: block;
+    margin: 0;
+}
+
+.liMenu a{
+    display: block;
+    color: white;
+    font-size: 18px;
+    font-family: "DM Sans",sans-serif;
+    font-weight: 300;
+    transition: all 0.5s;
+    padding: 20px 10px;
+}
+
+.liMenu a:hover{
+    background-color: rgba(0,0,0,0.2);
+}
+
+
+.divMenu{
+    display: flex;
+    justify-self: center;
+    gap: 10px;
+    padding-left: 13%;
+}
+
+.btnMenu{
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
+    color: white;
+    background-color: rgb(221, 91, 128);
+    border-radius: 35px;
+    padding: 10px 20px;
+    transition: all 0.5s; 
+}
+
+.btnMenu i {
+    font-size: 18px;
+    margin-right: 5px;
+}
+
+.btnMenu:hover{
+    color: rgb(221, 91, 128);
+    background-color: white;
+}
+
+.logo{
+    justify-self: start;
+    margin-left: 13%;
+}
+
+.logo a img{
+    width: 50px;
+}
+
+
+#menu-toggle {
+    display: none;
+}
+
+.hamburger-label {
+    display: none;
+    flex-direction: column;
+    gap: 6px;
+    padding: 5px;
+}
+
+.hamburger-label span {
+    display: block;
+    width: 30px;
+    height: 3px;
+    background-color: #ffffff;
+    border-radius: 2px;
+}
+
+
+
+#background{
+    position: relative;
+    background-image: url(../images/organiquinho.jpg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 100vh;
+    margin-bottom: 1%;
+}
+
+.gradiente{
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.2);
+    z-index: 0;
+}
+
+.divTitulo{
+   position: relative;
+   display: flex;
+   flex-direction: column;
+   z-index: 1;
+   margin-left: 2%;
+}
+
+.titulo{
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    font-size: 47px;
+    padding-top: 18%;
+    margin-left: 6%;
+}
+
+.subtitulo{
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    font-size: 22px;
+    margin-left: 6%;
+    margin-bottom: 2%;
+}
+
+.btn{
+    font-family: "Montserrat", sans-serif;
+    font-size: 19px;
+    color: white;
+    background-color: rgb(221, 91, 128);
+    border-radius: 50%;
+    padding: 0.5%;
+    padding-left: 0.9%;
+    margin-left: 6%;
+    width: 3.5%;
+    transition: all 0.5s;
+    text-decoration: none;
+}
+
+.btn i{
+    font-size: 25px;
+    padding-left: 7%;
+    padding-top: 13%;
+}
+
+.btn:hover{
+    color: rgb(221, 91, 128);
+    background-color: white;
+}
+
+
+
+.secForm{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 4%;
+}
+
+.caixaForm{
+    display: flex;
+    flex-direction: row;
+    box-sizing: border-box;
+    width: 95%;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+    margin-bottom: 3%;
+}
+
+
+.divForm{
+    width: 35%;
+    background-color: rgb(221, 91, 128);
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    padding: 2%;
+}
+
+.divForm h1{
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    font-size: 45px;
+    font-weight: 500;
+}
+
+.divForm h2{
+    width: 100%;
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+    margin-bottom: 5%;
+}
+
+
+.caixaEnviar{
+    background-color: rgb(219, 135, 159);
+    border: solid 1px white;
+    padding: 2%;
+    border-radius: 10px;
+}
+
+.caixaEnviar h2{
+    color: rgb(255, 255, 255);
+    font-family: "Montserrat", sans-serif;
+    font-size: 23px;
+} 
+
+
+
+
+.divForm2{
+    width: 79%;
+    padding: 2%;
+}
+
+.divForm2 h2{
+    color: rgb(221, 91, 128);
+    font-family: "Montserrat", sans-serif;
+    font-size: 40px;
+    font-weight: 500;
+    margin-bottom: 1.5%;
+}
+
+.label{
+    font-family: "DM Sans", sans-serif;
+    font-size: 20px;
+    font-weight: 300;
+    color: rgb(99, 99, 99);
+}
+
+.opc{
+    font-family: "DM Sans", sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    color: rgb(61, 61, 61);
+}
+
+#nome{
+    width: 95%;
+    height: 7vh;
+    border: 1px solid rgb(145, 143, 143);
+    border-radius: 4px;
+    margin-bottom: 2%;
+    font-size: 18px;
+    font-family: "Inter", sans-serif;
+    color: rgb(61, 61, 61);
+    padding: 1%;
+}
+
+#nome:focus{
+    outline: 1px solid rgb(255, 144, 176);
+    border-radius: 4px;
+}
+
+#email{
+    width: 95%;
+    height: 7vh;
+    border: 1px solid rgb(145, 143, 143);
+    border-radius: 4px;
+    font-size: 18px;
+    font-family: "Inter", sans-serif;
+    color: rgb(61, 61, 61);
+    padding: 1%;
+    margin-bottom: 2%;
+
+}
+
+#email:focus{
+    outline: 1px solid rgb(255, 144, 176);
+    border-radius: 4px;
+}
+
+.contForm{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 5%;
+    margin-bottom: 2%;
+}
+
+.div1{
+    width: 50%;
+}
+
+#telefone{
+    width: 90%;
+    height: 6vh;
+    border: 1px solid rgb(145, 143, 143);
+    border-radius: 4px;
+    margin-bottom: 2%;
+    font-family: "DM Sans", sans-serif;
+    font-size: 18px;
+    font-family: "Inter", sans-serif;
+    color: rgb(61, 61, 61);
+    padding: 1%;    
+}
+
+#telefone:focus{
+    outline: 1px solid rgb(219, 135, 159);
+}
+
+.labelSex{
+    font-family: "DM Sans", sans-serif;
+    font-size: 21px;
+    font-weight: 300;
+    color: rgb(99, 99, 99);
+    padding-bottom: 5%;
+}
+
+.span{
+    font-family: "DM Sans";
+    font-size: 18px;
+    color: rgb(61, 61, 61);
+    margin-right: 2%;
+}
+
+.rb{
+    margin-right: 3%;
+}
+
+.contForm2{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6%;
+    margin-bottom: 2%;
+}
+
+.div2{
+    width: 30%;
+}
+
+#dataHosp{
+    width: 95%;
+    height: 7vh;
+    border: none;
+    border-radius: 0;
+    border-bottom: 1px solid rgb(77, 77, 77);
+    border-bottom-color: rgb(110, 110, 110);
+    color: transparent;
+    transition: border-color 0.2s, color 0.2s;
+    font-family: "DM Sans", sans-serif;
+    font-size: 17px;
+    text-align: center;
+    margin-right: 3%;
+}
+
+#dataHosp::-webkit-datetime-edit-text {
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+#dataHosp:focus,
+#dataHosp:valid{
+    color: rgb(61, 61, 61);
+    border: none;
+    outline: none;
+    border-bottom: 1px solid rgb(77, 77, 77);
+    border-bottom-color: rgb(219, 135, 159);
+}
+
+#dataHosp::-webkit-calendar-picker-indicator{
+    cursor: pointer;
+    opacity: 0.5;
+}
+
+#dataHosp::-webkit-calendar-picker-indicator:hover{
+    opacity: 1;
+}
+
+#suite{
+    width: 95%;
+    height: 7vh;
+    border: 1px solid rgb(145, 143, 143);
+    border-radius: 4px;
+    margin-bottom: 2%;
+    font-size: 17px;
+    font-family: "Inter", sans-serif;
+    color: rgb(61, 61, 61);
+    padding: 1%;    
+}
+
+#suite:focus{
+    outline: 1px solid rgb(219, 135, 159);
+}
+
+.op:focus{
+    outline: 1px solid rgb(219, 135, 159);
+}
+
+.op{
+    font-size: 16px;
+}
+
+#diaria{
+    width: 80%;
+    height: 6.5vh;
+    font-family: "DM Sans", sans-serif;
+    font-size: 17px;
+    border: solid 1px rgb(110, 110, 110);
+    border-radius: 3px;
+    padding: 1%;
+    color: rgb(61, 61, 61);
+}
+
+#diaria:focus{
+    outline: 1px solid rgb(219, 135, 159);
+}
+
+.labelCb{
+    font-family: "DM Sans";
+    font-size: 20px;
+    color: rgb(90, 90, 90);
+}
+
+.span2{
+    font-family: "DM Sans";
+    font-size: 18px;
+    color: rgb(61, 61, 61);
+    margin-right: 1%;
+}
+
+.cb{
+    margin-right: 11%;
+    margin-bottom: 3%;
+}
+
+.cbzinha{
+    margin-right: 1%;
+}
+
+.termo{
+    color: rgb(61, 61, 61);
+    font-family: "DM Sans", sans-serif;
+    font-size: 18px;
+    margin-bottom: 4%;
+}
+
+.divTermo{
+    margin-bottom: 2%;
+}
+
+.orcamento{
+    width: 100%;
+    color: white;
+    background-color: rgb(221, 91, 128);
+    border-radius: 10px;
+    border: none;
+    padding: 1%;
+    font-family: "DM Sans", sans-serif;
+    font-size: 20px;
+    transition: all 0.5s;
+    cursor: pointer;
+}
+
+.orcamento:hover{
+    color: rgb(221, 91, 128);
+    background-color:   rgb(255, 255, 255);
+}
+
+
+
+
+#caixaExibe{
+    display: none;
+    width: 95%;
+    box-sizing: border-box;
+    box-shadow: 0 0 15px rgba(221, 91, 128, 0.8);
+    border-radius: 10px;
+}
+
+.divExibe1{
+    width: 100%;
+    background-color: rgb(221, 91, 128);
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.divI{
+    display: flex;
+    align-items: center;
+    gap: 2%;
+    margin-left: 3%;
+    padding: 0.8%;
+}
+
+.divI i{
+    color: rgb(221, 91, 128);
+    background-color: white;
+    border-radius: 20%;
+    font-size: 20px;
+    padding: 1%;
+}
+
+.divI h2{
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    font-size: 30px;
+    font-weight: 500;
+}
+
+
+.divFormO{
+    padding: 2%;
+}
+
+.labelO{
+    color: rgb(0, 0, 0);
+    font-family: "DM Sans", sans-serif;
+    font-size: 18px;
+}
+
+.containerO{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    gap: 5%;
+    margin-bottom: 2%;
+}
+
+.divO{
+    width: 46%;
+}
+
+#nomeO{
+    width: 100%;
+    font-family: "DM Sans", sans-serif;
+    font-size: 15px;
+    border: none;
+    background-color: rgb(255, 255, 255);
+    border-radius: 5px;
+    padding: 0.7%;
+}
+
+#nomeO:hover{
+    outline: 3px solid rgb(255, 121, 159);
+}
+
+#nomeO:focus{
+    outline: 3px solid rgb(255, 121, 159);
+}
+
+#emailO{
+    width: 100%;
+    font-family: "DM Sans", sans-serif;
+    font-size: 15px;
+    border: none;
+    background-color: rgb(255, 255, 255);
+    border-radius: 5px;
+    padding: 0.7%;
+}
+
+#emailO:hover{
+    outline: 3px solid rgb(255, 121, 159);
+}
+
+#emailO:focus{
+    outline: 3px solid rgb(255, 121, 159);
+}
+
+.containerO2{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    gap: 5%;
+    margin-bottom: 2%;
+}
+
+.divO2{
+    width: 32%;
+}
+
+#telefoneO{
+    width: 100%;
+    font-family: "DM Sans", sans-serif;
+    font-size: 15px;
+    border: none;
+    background-color: rgb(255, 255, 255);
+    border-radius: 5px;
+    padding: 0.7%;
+}
+
+#telefoneO:hover{
+    outline: 3px solid rgb(255, 121, 159);
+}
+
+#telefoneO:focus{
+    outline: 3px solid rgb(255, 121, 159);
+}
+
+#dataHospO{
+    width: 95%;
+    border: none;
+    border-radius: 0;
+    border-bottom: 1px solid rgb(221, 91, 128);
+    background-color: rgb(255, 255, 255);
+    font-family: "DM Sans", sans-serif;
+    font-size: 15px;
+    text-align: center;
+}
+
+#dataHospO:focus{
+    outline: none;
+}
+
+
+#dataHospO::-webkit-calendar-picker-indicator:hover{
+    opacity: 1;
+}
+
+#dataHospO::-webkit-datetime-edit-text{
+    padding: 0 15px;
+}
+
+#generoO{
+    width: 90%;
+    font-family: "DM Sans", sans-serif;
+    font-size: 15px;
+    border: none;
+    background-color: rgb(255, 255, 255)                                                             ;
+    border-radius: 5px;
+    padding: 0.7%;
+}
+
+#generoO:hover{
+    outline: 3px solid rgb(255, 121, 159);
+}
+
+#generoO:focus{
+    outline: 3px solid rgb(255, 121, 159);
+}
+
+.containerO3{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    gap: 3%;
+    margin-bottom: 2%;
+}
+
+.divAdO{
+    width: 33%;
+}
+
+.divO2poto0{
+    width: 30%;
+    margin-right: 1%;
+}
+
+.divO3{
+    width: 30%;
+}
+
+#adicionalO{
+    width: 100%;
+    font-family: "DM Sans", sans-serif;
+    font-size: 15px;
+    border: none;
+    background-color: rgb(255, 255, 255);
+    border-radius: 5px;
+    padding: 0.7%;
+}
+
+#adicionalO:hover{
+    outline: 3px solid rgb(255, 121, 159);
+}
+
+#adicionalO:focus{
+    outline: 3px solid rgb(255, 121, 159);
+}
+
+#diariaO{
+    width: 90%;
+    font-family: "DM Sans", sans-serif;
+    font-size: 15px;
+    border: none;
+    background-color: rgb(255, 255, 255);
+    border-radius: 5px;
+    padding: 0.7%;
+}
+
+#diariaO:hover{
+    outline: 3px solid rgb(255, 121, 159);
+}
+
+#diariaO:focus{
+    outline: 3px solid rgb(255, 121, 159);
+}
+
+#acomodacaoO{
+    width: 90%;
+    font-family: "DM Sans", sans-serif;
+    font-size: 15px;
+    border: none;
+    background-color: rgb(255, 255, 255);
+    border-radius: 5px;
+    padding: 0.7%;
+}
+
+#acomodacaoO:hover{
+    outline: 3px solid rgb(255, 121, 159);
+}
+
+#acomodacaoO:focus{
+    outline: 3px solid rgb(255, 121, 159);
+}
+
+#valorTotalO{
+    width: 100%;
+    font-family: "DM Sans", sans-serif;
+    font-size: 15px;
+    border: none;
+    background-color: rgb(255, 255, 255);
+    border-radius: 5px;
+    padding: 0.7%;
+}
+
+#valorTotalO:hover{
+    outline: 3px solid rgb(255, 121, 159);
+}
+
+#valorTotalO:focus{
+    outline: 3px solid rgb(255, 121, 159);
+}
+
+#valorDiariaO{
+    width: 100%;
+    font-family: "DM Sans", sans-serif;
+    font-size: 15px;
+    border: none;
+    background-color: rgb(255, 255, 255);
+    border-radius: 5px;
+    padding: 0.7%;
+}
+
+#valorDiariaO:hover{
+    outline: 3px solid rgb(255, 121, 159);
+}
+
+#valorDiariaO:focus{
+    outline: 3px solid rgb(255, 121, 159);
+}
+
+
+
+
+/*Sec padrão de caixas com sugestões*/
+
+.secCaixas {
+    width: 100%;
+    position: relative;
+    margin-bottom: 3%;
+}
+
+.tituloCaixa {
+    color: rgb(221, 91, 128);
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 31px;
+    margin-left: 4%;
+}
+
+.subCaixa {
+    color: rgb(43, 43, 43);
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    margin-left: 4%;
+}
+
+.divCaixa {
+    display: flex;
+    justify-content: left;
+    flex-direction: column;
+    margin-left: 3%;
+    margin-bottom: 3%;
+}
+
+
+.caixaEvento {
+    display: flex;
+    width: 40%;
+    box-sizing: border-box;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+    flex-shrink: 0;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    border-top-left-radius: 30px;
+    border-bottom-left-radius: 30px;
+}
+
+.imagemRosa {
+    display: block;
+    width: 45%;
+    border-top-left-radius: 30px;
+    border-bottom-left-radius: 30px;
+    border-top-right-radius: 40%;
+    border-bottom-right-radius: 40%;
+    flex-shrink: 0;
+}
+
+.subAcomod {
+    color: rgb(221, 91, 128);
+    width: 100%;
+    font-family: "DM Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 27px;
+    margin: 0;
+    margin-right: 30%;
+}
+
+.pAcomod {
+    width: 100%;
+    font-family: "DM Sans", sans-serif;
+    font-size: 18px;
+    margin-left: 1%;
+    margin-bottom: 17%;
+}
+
+.aAcomod {
+    color: white;
+    background-color: rgb(221, 91, 128);
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+    border-radius: 10px;
+    padding: 2.5%;
+    transition: all 0.5s;
+    margin-left: 0;
+    text-decoration: none;
+}
+
+.aAcomod:hover {
+    color: rgb(221, 91, 128);
+    background-color: rgb(255, 255, 255);
+}
+
+.divAcomod {
+    width: 55%;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+
+.containerCaixas {
+    display: flex;
+    justify-content: center;
+    gap: 7%;
+}
+
+
+
+
+
+footer {
+    background-color: white;
+    width: 100%;
+    position: relative;
+    padding: 2%;
+}
+
+.imgLogo {
+    display: block;
+    width: 70%;
+    margin: 0;
+    margin-left: 27%;
+}
+
+.divLogo {
+    width: 25%;
+}
+
+
+.linkFooter {
+    color: rgb(198, 93, 123);
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 19px;
+    margin-bottom: 4%;
+    transition: all 0.5s;
+    text-decoration: none;
+}
+
+.linkFooter:hover {
+    text-decoration: underline;
+}
+
+
+.divLinkP {
+    display: flex;
+    flex-direction: column;
+    padding-top: 1%;
+}
+
+.subFooter {
+    color: rgb(198, 93, 123);
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 22px;
+}
+
+.pFoot {
+    text-align: start;
+    width: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 400;
+    font-size: 16.5px;
+    margin-bottom: 1%;
+}
+
+.divContFoot {
+    padding-bottom: 3.5%;
+}
+
+.telFoot {
+    color: rgb(198, 93, 123);
+    width: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 400;
+    font-size: 19px;
+    margin-bottom: 5%;
+}
+
+.linkFC {
+    display: flex;
+    justify-content: center;
+    color: white;
+    background-color: rgb(236, 112, 147);
+    border-radius: 10px;
+    width: 60%;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 19px;
+    padding: 1%;
+    margin-bottom: 2%;
+    text-decoration: none;
+}
+
+.linkFC:hover {
+    background-color: rgb(175, 83, 109);
+}
+
+
+.copy {
+    font-family: "Inter", sans-serif;
+    font-size: 15px;
+    margin-top: 9%;
+}
+
+.divCopy {
+    padding-top: 3%;
+}
+
+.containerFoot {
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6%;
+}
+
+.containerFoot>div {
+    width: 25%;
+}
